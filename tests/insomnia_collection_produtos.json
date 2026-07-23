@@ -1,0 +1,152 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: TesteCollection
+meta:
+  id: wrk_12bd98011de44835ac6b87146cd80c16
+  created: 1784820933140
+  modified: 1784821035564
+  description: ""
+collection:
+  - url: http://127.0.0.1:8000/api/criarProduto
+    name: CriarProduto
+    meta:
+      id: req_a56b22feeb2745489def1ff7171a8987
+      created: 1784820949285
+      modified: 1784821959476
+      isPrivate: false
+      description: ""
+      sortKey: -1784820949285
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "nome": "Cadeira Gamer",
+          "descricao": "Cadeira Ergonômica Reclinável",
+          "preco": 1200.50,
+          "quantidade_estoque": 8
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/listarProdutos
+    name: ListarProdutos
+    meta:
+      id: req_4d005fedbccf43039785f6b15f9e7a07
+      created: 1784821432200
+      modified: 1784821966527
+      isPrivate: false
+      description: ""
+      sortKey: -1784821432200
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/products
+    name: FiltrarProdutos
+    meta:
+      id: req_8f0cdcad160e477193deec4a296e382c
+      created: 1784821520489
+      modified: 1784822331679
+      isPrivate: false
+      description: ""
+      sortKey: -1784821520489
+    method: GET
+    parameters:
+      - name: name
+        value: cadeira
+        description: ""
+        disabled: false
+        type: text
+        multiline: false
+      - name: min_price
+        value: "100"
+        description: ""
+        disabled: false
+      - name: max_price
+        value: "300"
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/atualizarProduto
+    name: AtualizarProduto
+    meta:
+      id: req_8baaea16c22147598073dbe0744f5031
+      created: 1784821587799
+      modified: 1784822380542
+      isPrivate: false
+      description: ""
+      sortKey: -1784821587799
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "produto_id": 9,
+          "nome": "Cadeira Gamer Confort Pro",
+          "descricao": "Reclinável com almofada",
+          "preco": 250.00,
+          "quantidade_estoque": 5
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/deletarProduto/5
+    name: DeletarProduto
+    meta:
+      id: req_b31fd58e3d944262a03c5c42f394643b
+      created: 1784821645151
+      modified: 1784822410681
+      isPrivate: false
+      description: ""
+      sortKey: -1784821645151
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_bf98eaaf5867d9617498b7ba24d863642533b124
+    created: 1784820933158
+    modified: 1784820933158
+environments:
+  name: Base Environment
+  meta:
+    id: env_bf98eaaf5867d9617498b7ba24d863642533b124
+    created: 1784820933156
+    modified: 1784820933156
+    isPrivate: false
